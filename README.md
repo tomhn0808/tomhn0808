@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @tomhn0808, Belgian🇧🇪🇪🇺 cybersecurity consultant.
 - 👀 I’m interested in digital forensics, network security, scripting, containerization, OS security, malware analysis, cyptanalysis, log management, cyber threat intelligence, OSINT, and application of machine learning in different scenarios.
-- 🤓About my previous experiences, I'm gratuated with great distinction from the Bachelor degree in system security at Henallux College. I’m also gratuated from a Master degree in Digital Forensics at Halmstad University in Sweden🇸🇪. About my professional experience, I worked inside one of the biggest hospital of my country for the implementation of a SIEM system to manage the logs and events in the infrastructure.
+- 🤓As for my education, I graduated with great distinction from Henallux with a Bachelor's degree in System Security, and I also earned a Master's degree in Digital Forensics from Halmstad University in Sweden🇸🇪.. About my professional experience, I worked at one of the biggest hospitals in my country, helping implement a SIEM system to monitor logs and events across their infrastructure. Additionally, I taught cybersecurity to bachelor's and master's students for two years.
 - 📫 How to reach me: Contact me by mail: tomhinne2@gmail.com
 
 <!---
